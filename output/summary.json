@@ -1,0 +1,19 @@
+{
+  "total_listings": 500,
+  "distinct_products": 164,
+  "duplicate_groups": 126,
+  "singleton_groups": 38,
+  "confidence_statistics": {
+    "note": "Heuristic cohesion/separation scores derived from pairwise matching scores; not verified ground-truth accuracy.",
+    "mean": 0.9074,
+    "min": 0.6947,
+    "max": 1.0,
+    "distribution": {
+      "<0.50": 0,
+      "0.50-0.69": 1,
+      "0.70-0.84": 38,
+      "0.85-1.00": 125
+    }
+  },
+  "execution_time_seconds": 0.1613
+}
